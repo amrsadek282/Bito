@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #1E293B;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes bito-blink {
+  0%, 92%, 100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.08);
+  }
+}
+
+@keyframes bito-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes bito-dot-pulse {
+  0%, 80%, 100% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+.animate-bito-blink {
+  animation: bito-blink 4.6s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-bito-float {
+  animation: bito-float 3.8s ease-in-out infinite;
+}
+
+.animate-bito-dot-1 {
+  animation: bito-dot-pulse 1.4s ease-in-out infinite;
+}
+.animate-bito-dot-2 {
+  animation: bito-dot-pulse 1.4s ease-in-out 0.22s infinite;
+}
+.animate-bito-dot-3 {
+  animation: bito-dot-pulse 1.4s ease-in-out 0.44s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-bito-blink,
+  .animate-bito-float,
+  .animate-bito-dot-1,
+  .animate-bito-dot-2,
+  .animate-bito-dot-3 {
+    animation: none !important;
+  }
+}
+
+@media print {
+  header,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}

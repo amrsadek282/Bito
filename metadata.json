@@ -1,0 +1,6 @@
+{
+  "name": "Bito Character Studio — 3D Design Sheet & Production Bible",
+  "description": "3D character design sheet and production bible for BitCraft's AI guide robot mascot Bito, featuring orthographic turnarounds, digital expressions, hardware callouts, action poses, and PBR palette specifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
